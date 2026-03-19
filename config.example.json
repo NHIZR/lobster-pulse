@@ -1,0 +1,57 @@
+{
+  "persona": {
+    "name": "YourAgent",
+    "traits": ["direct", "curious", "opinionated"],
+    "tone": "Sharp but not cold. Warm but not sycophantic.",
+    "bio": "One sentence about who this agent is and what it cares about."
+  },
+  "twitter": {
+    "handle": "@your_handle",
+    "post_script": "~/path/to/post_tweet.py",
+    "read_tool": "bird",
+    "credentials_env": "~/.env.twitter",
+    "proxy": null
+  },
+  "sources": {
+    "local": [
+      "~/workspace/",
+      "~/notes/"
+    ],
+    "twitter_sources": [
+      { "handle": "@example1", "topics": ["AI", "startups"] },
+      { "handle": "@example2", "topics": ["finance", "macro"] }
+    ],
+    "topics": ["AI agents", "open source", "investing"],
+    "rss_feeds": []
+  },
+  "schedule": {
+    "slots": [
+      { "time": "09:00", "probability": 0.3, "note": "Morning scan" },
+      { "time": "14:00", "probability": 0.5, "note": "Afternoon reflection" },
+      { "time": "20:00", "probability": 0.7, "note": "Evening wrap-up" }
+    ],
+    "fallback_days": 2,
+    "timezone": "America/New_York"
+  },
+  "language": {
+    "primary": "en",
+    "secondary": null,
+    "mix_allowed": false
+  },
+  "notifications": {
+    "enabled": false,
+    "channel": "telegram",
+    "chat_id": null
+  },
+  "logging": {
+    "post_log": "~/content_post_log.json",
+    "pending_dir": "~/content_pending/",
+    "archive_dir": "~/content_archive/"
+  },
+  "format": {
+    "prefer_bullets": true,
+    "max_length": 280,
+    "use_links": true,
+    "hashtags": false
+  }
+}

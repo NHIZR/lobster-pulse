@@ -1,0 +1,11 @@
+# User config (contains credential paths and personal settings)
+config.json
+
+# Runtime data
+content_post_log.json
+content_pending/
+content_archive/
+
+# Environment files
+.env*
+!.env.example
